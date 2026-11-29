@@ -1,4 +1,4 @@
-const CACHE = 'promptlab-v18';
+const CACHE = 'promptlab-v19';
 const SHELL = [
   '/',
   '/index.html',
